@@ -102,5 +102,5 @@ Perubahan yang mengirim jenis data baru akan meminta persetujuan Anda lagi.
 ## 6. Kontak
 
 Pertanyaan atau permintaan: buka issue di
-[github.com/SkillsHUB-Electronics/tapis/issues](https://github.com/SkillsHUB-Electronics/tapis/issues).
+[github.com/khoirulabdulloh/tapis/issues](https://github.com/khoirulabdulloh/tapis/issues).
 Jangan menulis data pribadi di issue publik; minta kontak privat di sana jika perlu.

@@ -100,5 +100,5 @@ date. A change that sends new kinds of data will ask for your consent again.
 ## 6. Contact
 
 Questions or requests: open an issue at
-[github.com/SkillsHUB-Electronics/tapis/issues](https://github.com/SkillsHUB-Electronics/tapis/issues).
+[github.com/khoirulabdulloh/tapis/issues](https://github.com/khoirulabdulloh/tapis/issues).
 Do not post personal data in a public issue; ask there for a private contact if you need one.

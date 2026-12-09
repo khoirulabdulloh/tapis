@@ -2,7 +2,7 @@
 
 Tapis is in **beta**. The Windows PC app is the focus; this page says what is done, what
 is being considered, and what is on hold. It is a plan, not a promise: priorities follow user
-feedback, so open an [issue](https://github.com/SkillsHUB-Electronics/tapis/issues/new/choose)
+feedback, so open an [issue](https://github.com/khoirulabdulloh/tapis/issues/new/choose)
 if something here matters to you.
 
 ## Done

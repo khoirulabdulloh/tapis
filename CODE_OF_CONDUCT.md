@@ -21,7 +21,7 @@ and other channels where you represent the project).
 ## Reporting
 
 Report a problem to the maintainers through a
-[private security advisory](https://github.com/SkillsHUB-Electronics/tapis/security/advisories/new)
+[private security advisory](https://github.com/khoirulabdulloh/tapis/security/advisories/new)
 (choose it even though it is not a security issue) or by contacting the repository owner on GitHub.
 Reports are handled confidentially.
 

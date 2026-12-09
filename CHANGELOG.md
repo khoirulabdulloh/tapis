@@ -3,9 +3,12 @@
 All notable changes to Tapis (called Noise Filter before 0.11.0) are listed here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/). Downloads and full release notes are on the
-[releases page](https://github.com/SkillsHUB-Electronics/tapis/releases).
+[releases page](https://github.com/khoirulabdulloh/tapis/releases).
 
 ## [Unreleased]
+
+### Changed
+- Repository links, the model update address and the issue forms now point to the repository's new owner (`khoirulabdulloh/tapis`). The model update check only accepts addresses under that owner.
 
 ## [0.12.1] - 2026-11-29
 
@@ -198,21 +201,21 @@ Accessibility fixes from a WCAG 2.1 AA review of the app and the sample review p
 - Offline Windows installer with VB-CABLE bundled.
 - App icon.
 
-[Unreleased]: https://github.com/SkillsHUB-Electronics/tapis/compare/v0.12.1...HEAD
-[0.12.1]: https://github.com/SkillsHUB-Electronics/tapis/compare/v0.12.0...v0.12.1
-[0.12.0]: https://github.com/SkillsHUB-Electronics/tapis/compare/v0.11.2...v0.12.0
-[0.11.2]: https://github.com/SkillsHUB-Electronics/tapis/releases/tag/v0.11.2
-[0.11.1]: https://github.com/SkillsHUB-Electronics/tapis/releases/tag/v0.11.1
-[0.11.0]: https://github.com/SkillsHUB-Electronics/tapis/releases/tag/v0.11.0
-[0.10.0]: https://github.com/SkillsHUB-Electronics/tapis/releases/tag/v0.10.0
-[0.9.0]: https://github.com/SkillsHUB-Electronics/tapis/releases/tag/v0.9.0
-[0.8.0]: https://github.com/SkillsHUB-Electronics/tapis/releases/tag/v0.8.0
-[0.7.1]: https://github.com/SkillsHUB-Electronics/tapis/releases/tag/v0.7.1
-[0.7.0]: https://github.com/SkillsHUB-Electronics/tapis/releases/tag/v0.7.0
-[0.6.1]: https://github.com/SkillsHUB-Electronics/tapis/releases/tag/v0.6.1
-[0.6.0]: https://github.com/SkillsHUB-Electronics/tapis/releases/tag/v0.6.0
-[0.5.1]: https://github.com/SkillsHUB-Electronics/tapis/releases/tag/v0.5.1
-[0.5.0]: https://github.com/SkillsHUB-Electronics/tapis/releases/tag/v0.5.0
-[0.4.0]: https://github.com/SkillsHUB-Electronics/tapis/releases/tag/v0.4.0
-[0.3.0]: https://github.com/SkillsHUB-Electronics/tapis/releases/tag/v0.3.0
-[0.2.0-beta.1]: https://github.com/SkillsHUB-Electronics/tapis/releases/tag/v0.2.0-beta.1
+[Unreleased]: https://github.com/khoirulabdulloh/tapis/compare/v0.12.1...HEAD
+[0.12.1]: https://github.com/khoirulabdulloh/tapis/compare/v0.12.0...v0.12.1
+[0.12.0]: https://github.com/khoirulabdulloh/tapis/compare/v0.11.2...v0.12.0
+[0.11.2]: https://github.com/khoirulabdulloh/tapis/releases/tag/v0.11.2
+[0.11.1]: https://github.com/khoirulabdulloh/tapis/releases/tag/v0.11.1
+[0.11.0]: https://github.com/khoirulabdulloh/tapis/releases/tag/v0.11.0
+[0.10.0]: https://github.com/khoirulabdulloh/tapis/releases/tag/v0.10.0
+[0.9.0]: https://github.com/khoirulabdulloh/tapis/releases/tag/v0.9.0
+[0.8.0]: https://github.com/khoirulabdulloh/tapis/releases/tag/v0.8.0
+[0.7.1]: https://github.com/khoirulabdulloh/tapis/releases/tag/v0.7.1
+[0.7.0]: https://github.com/khoirulabdulloh/tapis/releases/tag/v0.7.0
+[0.6.1]: https://github.com/khoirulabdulloh/tapis/releases/tag/v0.6.1
+[0.6.0]: https://github.com/khoirulabdulloh/tapis/releases/tag/v0.6.0
+[0.5.1]: https://github.com/khoirulabdulloh/tapis/releases/tag/v0.5.1
+[0.5.0]: https://github.com/khoirulabdulloh/tapis/releases/tag/v0.5.0
+[0.4.0]: https://github.com/khoirulabdulloh/tapis/releases/tag/v0.4.0
+[0.3.0]: https://github.com/khoirulabdulloh/tapis/releases/tag/v0.3.0
+[0.2.0-beta.1]: https://github.com/khoirulabdulloh/tapis/releases/tag/v0.2.0-beta.1

@@ -66,7 +66,7 @@ by itself.
 
 The installer is not code-signed yet, so Windows may show *Windows protected your PC*. Choose
 **More info › Run anyway** if you downloaded it from the
-[official releases page](https://github.com/SkillsHUB-Electronics/tapis/releases).
+[official releases page](https://github.com/khoirulabdulloh/tapis/releases).
 
 ## Reset all settings
 
@@ -75,6 +75,6 @@ start uses the defaults.
 
 ## Still stuck?
 
-Open a [bug report](https://github.com/SkillsHUB-Electronics/tapis/issues/new?template=bug_report.yml)
+Open a [bug report](https://github.com/khoirulabdulloh/tapis/issues/new?template=bug_report.yml)
 with the Tapis version (Settings › About), your Windows version, the devices you use and
 what the status bar shows. The output of `tapisctl status` helps a lot.

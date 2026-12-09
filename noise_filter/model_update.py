@@ -26,9 +26,9 @@ from . import __version__
 
 MANIFEST_URL = os.environ.get(
     "NF_MODEL_MANIFEST_URL",
-    "https://raw.githubusercontent.com/SkillsHUB-Electronics/tapis/HEAD/noise_filter/models/manifest.json")
-ALLOWED_PREFIXES = ("https://raw.githubusercontent.com/SkillsHUB-Electronics/",
-                    "https://github.com/SkillsHUB-Electronics/")
+    "https://raw.githubusercontent.com/khoirulabdulloh/tapis/HEAD/noise_filter/models/manifest.json")
+ALLOWED_PREFIXES = ("https://raw.githubusercontent.com/khoirulabdulloh/",
+                    "https://github.com/khoirulabdulloh/")
 MAX_MODEL_BYTES = 50 * 1024 * 1024
 
 

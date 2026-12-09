@@ -5,9 +5,9 @@ welcome. Issues may be written in English or Bahasa Indonesia; code, comments an
 
 ## Ways to help
 
-- **Report a bug** with the [bug report form](https://github.com/SkillsHUB-Electronics/tapis/issues/new?template=bug_report.yml).
+- **Report a bug** with the [bug report form](https://github.com/khoirulabdulloh/tapis/issues/new?template=bug_report.yml).
   Include the version (Settings › About), Windows version, devices, and `tapisctl status` output.
-- **Suggest a feature** with the [feature request form](https://github.com/SkillsHUB-Electronics/tapis/issues/new?template=feature_request.yml).
+- **Suggest a feature** with the [feature request form](https://github.com/khoirulabdulloh/tapis/issues/new?template=feature_request.yml).
 - **Share room noise** from the app (Settings › *Send a noise file…*). It directly improves the AI model.
 - **Send a pull request** for an open issue, or open an issue first for anything larger than a small fix.
 
@@ -16,7 +16,7 @@ Security problems go through [SECURITY.md](SECURITY.md), not public issues.
 ## Development setup
 
 ```powershell
-git clone https://github.com/SkillsHUB-Electronics/tapis
+git clone https://github.com/khoirulabdulloh/tapis
 cd tapis
 pip install -e .[audio,ai,ui,dev]
 pytest
