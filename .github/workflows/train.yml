@@ -35,8 +35,8 @@ jobs:
       MINUTES: ${{ github.event.inputs.minutes || '150' }}
       SPEAKERS: ${{ github.event.inputs.speakers || '10' }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
       - name: Install
@@ -44,7 +44,7 @@ jobs:
           pip install torch --index-url https://download.pytorch.org/whl/cpu
           pip install -e .[ai] scipy soundfile pystoi pesq onnx
       - name: Cache training data
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: data
           key: train-data-v1-ears${{ env.SPEAKERS }}-demand10-esc50
@@ -88,7 +88,7 @@ jobs:
           python -m training.train --clean data/clean --noise data/noise data/contrib --minutes "$MINUTES" \
             --batch 16 --workers 3 --version "$VER" --out runs/latest
           cat runs/latest/report.md >> $GITHUB_STEP_SUMMARY
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: always() && env.SKIP != '1'
         with:
           name: nfnet-${{ env.VER }}
