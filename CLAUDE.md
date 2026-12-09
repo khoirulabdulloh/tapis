@@ -7,8 +7,8 @@ Key facts that are easy to miss:
 
 - **The app is called Tapis** (Javanese for a sieve or filter). It was called **Noise Filter** until
   v0.11.0 (2026-11-23). The repository moved from `SkillsHUB-Electronics/Noise-Filter` to
-  `SkillsHUB-Electronics/tapis`; old links redirect. If a local clone still points to the old URL, run
-  `git remote set-url origin https://github.com/SkillsHUB-Electronics/tapis`.
+  `khoirulabdulloh/tapis`; old links redirect. If a local clone still points to the old URL, run
+  `git remote set-url origin https://github.com/khoirulabdulloh/tapis`.
 - New names: `Tapis.exe`, `Tapis-Setup-<version>.exe`, `C:\Program Files\Tapis`, `%APPDATA%\Tapis`,
   command-line companion `tapisctl` (was `nfctl`), MCP server `tapis`, pip command `tapis`.
 - Old names kept on purpose: Python package `noise_filter`, C++ core `nf-core` / `nf-cli`, Cloudflare

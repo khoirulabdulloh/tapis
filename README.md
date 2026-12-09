@@ -18,19 +18,19 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/SkillsHUB-Electronics/tapis/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/SkillsHUB-Electronics/tapis?style=flat-square&color=1f6feb&label=release"></a>
-  <a href="https://github.com/SkillsHUB-Electronics/tapis/actions/workflows/ci.yml"><img alt="CI status" src="https://img.shields.io/github/actions/workflow/status/SkillsHUB-Electronics/tapis/ci.yml?style=flat-square&label=CI"></a>
+  <a href="https://github.com/khoirulabdulloh/tapis/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/khoirulabdulloh/tapis?style=flat-square&color=1f6feb&label=release"></a>
+  <a href="https://github.com/khoirulabdulloh/tapis/actions/workflows/ci.yml"><img alt="CI status" src="https://img.shields.io/github/actions/workflow/status/khoirulabdulloh/tapis/ci.yml?style=flat-square&label=CI"></a>
   <img alt="Runs on Windows 10 and 11" src="https://img.shields.io/badge/runs%20on-Windows%2010%20%C2%B7%2011-0f62c9?style=flat-square&logo=windows&logoColor=white">
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-1f6feb?style=flat-square"></a>
   <br>
   <img alt="Written in Python and C++" src="https://img.shields.io/badge/written%20in-Python%20%C2%B7%20C%2B%2B17-0f62c9?style=flat-square&logo=python&logoColor=white">
   <img alt="10 ms frames at 48 kHz" src="https://img.shields.io/badge/latency-10%20ms%20frames%20%40%2048%20kHz-1f6feb?style=flat-square">
   <img alt="Controllable by CLI and MCP" src="https://img.shields.io/badge/agents-CLI%20%C2%B7%20MCP-0f62c9?style=flat-square">
-  <a href="https://github.com/SkillsHUB-Electronics/tapis/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/SkillsHUB-Electronics/tapis/total?style=flat-square&color=1f6feb"></a>
+  <a href="https://github.com/khoirulabdulloh/tapis/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/khoirulabdulloh/tapis/total?style=flat-square&color=1f6feb"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/SkillsHUB-Electronics/tapis/releases/latest"><img alt="Download for Windows" src="https://img.shields.io/badge/Download%20for%20Windows-0f62c9?style=for-the-badge&logo=windows&logoColor=white" height="40"></a>
+  <a href="https://github.com/khoirulabdulloh/tapis/releases/latest"><img alt="Download for Windows" src="https://img.shields.io/badge/Download%20for%20Windows-0f62c9?style=for-the-badge&logo=windows&logoColor=white" height="40"></a>
 </p>
 
 <br>
@@ -109,7 +109,7 @@ Details for each release are in the [changelog](CHANGELOG.md); what comes next i
 
 ## Install
 
-1. Download **`Tapis-Setup-<version>.exe`** from the [latest release](https://github.com/SkillsHUB-Electronics/tapis/releases/latest).
+1. Download **`Tapis-Setup-<version>.exe`** from the [latest release](https://github.com/khoirulabdulloh/tapis/releases/latest).
 2. Run it. The installer works offline: Python, Qt, the C++ core, the AI model and VB-CABLE are
    all inside. VB-CABLE is installed only if it is not there yet.
 3. Open **Tapis**, choose your microphone as the input, keep **CABLE Input** as the output,
@@ -122,7 +122,7 @@ working? See [troubleshooting](docs/troubleshooting.md).
 ## Quick start (from source)
 
 ```powershell
-git clone https://github.com/SkillsHUB-Electronics/tapis
+git clone https://github.com/khoirulabdulloh/tapis
 cd tapis
 pip install -e .[audio,ai,ui]
 tapis ui                        # the desktop app (add --demo for a synthetic signal, no mic needed)
@@ -179,7 +179,7 @@ Details: [ROADMAP.md](ROADMAP.md).
 ## Contributing
 
 Bug reports, feature ideas and pull requests are welcome. Start with [CONTRIBUTING.md](CONTRIBUTING.md),
-use the [issue templates](https://github.com/SkillsHUB-Electronics/tapis/issues/new/choose), and
+use the [issue templates](https://github.com/khoirulabdulloh/tapis/issues/new/choose), and
 report security problems privately as described in [SECURITY.md](SECURITY.md). Everyone taking part
 follows the [code of conduct](CODE_OF_CONDUCT.md).
 
