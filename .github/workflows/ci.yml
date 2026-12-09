@@ -10,8 +10,8 @@ jobs:
   windows:
     runs-on: windows-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
       - name: Download ONNX Runtime (Windows)
@@ -35,7 +35,7 @@ jobs:
         run: |
           noise_filter/_native/nf-cli.exe bench
           noise_filter/_native/nf-cli.exe devices
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: nf-core-windows-x64
           path: |
@@ -48,8 +48,8 @@ jobs:
     env:
       ORT_VERSION: "1.20.1"
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
       - name: Download ONNX Runtime
@@ -73,8 +73,8 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
       - name: Download ONNX Runtime (Windows)
@@ -120,7 +120,7 @@ jobs:
           $ver = (Select-String -Path pyproject.toml -Pattern '^version = "(.+)"').Matches[0].Groups[1].Value
           & $iscc "/DAppVersion=$ver" packaging/windows/installer.iss
           Get-ChildItem dist/*.exe
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: Tapis-Setup
           path: dist/Tapis-Setup-*.exe
