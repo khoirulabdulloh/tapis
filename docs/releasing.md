@@ -5,10 +5,14 @@
 2. **Update [CHANGELOG.md](../CHANGELOG.md)**: move the *Unreleased* entries under the new version
    with today's date, and add the compare link at the bottom.
 3. **Merge** the pull request into the default branch. CI must be green.
-4. **Publish a GitHub release** with tag `vX.Y.Z` on the default branch, title
-   `Tapis vX.Y.Z`, and the changelog section as the notes (in English).
-5. CI (`ci.yml`, `release: published`) builds `Tapis-Setup-X.Y.Z.exe` and attaches it to the
-   release, usually within about 15 minutes. Check that the file is there.
+4. **Create a draft GitHub release** with tag `vX.Y.Z` on the default branch, title
+   `Tapis vX.Y.Z`, and the changelog section as the notes (in English). Releases become
+   immutable once published, so nothing can be added afterwards.
+5. **Build the installer onto the draft:** run the *CI* workflow by hand on the default branch
+   (Actions, *Run workflow*) with the tag `vX.Y.Z`. It builds `Tapis-Setup-X.Y.Z.exe` and
+   attaches it to the draft, usually within about 15 minutes. It refuses if the version in
+   `pyproject.toml` does not match the tag or the release is not a draft.
+6. **Check** that the file is on the draft, then **publish** the draft.
 
 AI model updates do not need an app release: the weekly training workflow publishes new models
 that every app downloads on its next update check.

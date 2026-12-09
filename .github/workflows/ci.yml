@@ -3,8 +3,12 @@ name: CI
 on:
   push:
   pull_request:
-  release:
-    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Tag of a DRAFT release to attach the installer to (for example v0.12.2). Leave empty to only build."
+        required: false
+        default: ""
 
 jobs:
   windows:
@@ -124,9 +128,16 @@ jobs:
         with:
           name: Tapis-Setup
           path: dist/Tapis-Setup-*.exe
-      - name: Attach installer to the GitHub release
-        if: github.event_name == 'release'
+      - name: Attach installer to the draft GitHub release
+        if: github.event_name == 'workflow_dispatch' && inputs.tag != ''
         env:
           GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.tag }}
         shell: bash
-        run: gh release upload "${{ github.event.release.tag_name }}" dist/Tapis-Setup-*.exe --clobber
+        run: |
+          # Releases are immutable once published, so the installer must go onto a draft.
+          ver=$(sed -n 's/^version = "\(.*\)"/\1/p' pyproject.toml | head -1)
+          test "v$ver" = "$TAG" || { echo "pyproject.toml is $ver but the tag is $TAG"; exit 1; }
+          draft=$(gh release view "$TAG" --json isDraft --jq .isDraft)
+          test "$draft" = "true" || { echo "Release $TAG is not a draft"; exit 1; }
+          gh release upload "$TAG" dist/Tapis-Setup-*.exe --clobber
