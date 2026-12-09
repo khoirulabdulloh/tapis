@@ -8,6 +8,7 @@ All notable changes to Tapis (called Noise Filter before 0.11.0) are listed here
 ## [Unreleased]
 
 ### Changed
+- Releases now go through a draft: the installer is attached to a draft release by running the CI workflow by hand with the tag, then the draft is published. CI no longer attaches files when a release is published, so releases can be made immutable.
 - Removed the "Made by" credit line, which linked to the old account, from the end of the README.
 - Repository links, the model update address and the issue forms now point to the repository's new owner (`khoirulabdulloh/tapis`). The model update check only accepts addresses under that owner.
 

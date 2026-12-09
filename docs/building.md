@@ -51,7 +51,7 @@ iscc /DAppVersion=0.10.0 packaging/windows/installer.iss
 ```
 
 The result is `dist/Tapis-Setup-<version>.exe`. CI builds the same file on every push and
-attaches it to a GitHub release when one is published.
+attaches it to a draft GitHub release when the workflow is run by hand with a tag (see [releasing](releasing.md)).
 
 ## Regenerate the README screenshots
 
