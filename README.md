@@ -201,6 +201,5 @@ The [privacy policy](PRIVACY.md) ([Bahasa Indonesia](noise_filter/legal/PRIVACY.
 leaves the PC: only the AI model update check and noise samples you choose to send.
 
 <p align="center">
-  <img src="noise_filter/assets/icon_small.png" width="28" alt=""><br>
-  <sub>Made by <a href="https://github.com/SkillsHUB-Electronics">SkillsHUB Electronics</a>.</sub>
+  <img src="noise_filter/assets/icon_small.png" width="28" alt="">
 </p>

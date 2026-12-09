@@ -8,6 +8,7 @@ All notable changes to Tapis (called Noise Filter before 0.11.0) are listed here
 ## [Unreleased]
 
 ### Changed
+- Removed the "Made by" credit line, which linked to the old account, from the end of the README.
 - Repository links, the model update address and the issue forms now point to the repository's new owner (`khoirulabdulloh/tapis`). The model update check only accepts addresses under that owner.
 
 ## [0.12.1] - 2026-11-29
