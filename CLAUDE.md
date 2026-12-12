@@ -37,3 +37,6 @@ Key facts that are easy to miss:
   `setAccessibleName`, see `retranslate`); `test_accessible_names_and_focus` checks it. Custom-painted
   widgets draw their own focus ring (`ToggleSwitch`, `BandCheck`). All tab pages go through
   `widgets.scroll_page`. Review page: single-letter shortcuts can be switched off (WCAG 2.1.4).
+- v0.12.2 (2026-12-13): re-release. The v0.12.1 tag pointed to the v0.12.0 commit, so its installer
+  was 0.12.0. 0.12.2 ships the accessibility fixes plus the new-owner links and draft-release CI.
+  When releasing, create the tag only after the bump PR is merged and check the tag's commit.

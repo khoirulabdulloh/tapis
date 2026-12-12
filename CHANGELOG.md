@@ -7,6 +7,15 @@ All notable changes to Tapis (called Noise Filter before 0.11.0) are listed here
 
 ## [Unreleased]
 
+## [0.12.2] - 2026-12-13
+
+The v0.12.1 release was built from the wrong commit, so its installer was still 0.12.0 and did not
+include the accessibility fixes. 0.12.2 ships them together with the changes below.
+
+### Fixed
+- The installer and app now contain the 0.12.1 accessibility fixes (the v0.12.1 tag pointed to the
+  0.12.0 commit, so `Tapis-Setup-0.12.0.exe` was attached to it).
+
 ### Changed
 - Releases now go through a draft: the installer is attached to a draft release by running the CI workflow by hand with the tag, then the draft is published. CI no longer attaches files when a release is published, so releases can be made immutable.
 - Removed the "Made by" credit line, which linked to the old account, from the end of the README.
@@ -203,7 +212,8 @@ Accessibility fixes from a WCAG 2.1 AA review of the app and the sample review p
 - Offline Windows installer with VB-CABLE bundled.
 - App icon.
 
-[Unreleased]: https://github.com/khoirulabdulloh/tapis/compare/v0.12.1...HEAD
+[Unreleased]: https://github.com/khoirulabdulloh/tapis/compare/v0.12.2...HEAD
+[0.12.2]: https://github.com/khoirulabdulloh/tapis/compare/v0.12.1...v0.12.2
 [0.12.1]: https://github.com/khoirulabdulloh/tapis/compare/v0.12.0...v0.12.1
 [0.12.0]: https://github.com/khoirulabdulloh/tapis/compare/v0.11.2...v0.12.0
 [0.11.2]: https://github.com/khoirulabdulloh/tapis/releases/tag/v0.11.2
