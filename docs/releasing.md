@@ -8,6 +8,8 @@
 4. **Create a draft GitHub release** with tag `vX.Y.Z` on the default branch, title
    `Tapis vX.Y.Z`, and the changelog section as the notes (in English). Releases become
    immutable once published, so nothing can be added afterwards.
+   Create it only after the version bump is merged: the tag must point to that merge commit
+   (v0.12.1 was tagged on the 0.12.0 commit and shipped a 0.12.0 installer).
 5. **Build the installer onto the draft:** run the *CI* workflow by hand on the default branch
    (Actions, *Run workflow*) with the tag `vX.Y.Z`. It builds `Tapis-Setup-X.Y.Z.exe` and
    attaches it to the draft, usually within about 15 minutes. It refuses if the version in
